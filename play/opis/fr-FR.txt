@@ -4,7 +4,9 @@ Autoroutes Info : sorties
 KRATAK OPIS (76/80):
 Sorties, aires de service, carburant et trafic sur les autoroutes de France.
 
-PUN OPIS (2475/4000):
+PUN OPIS (3023/4000):
+⚠️ Application non officielle : Autoroutes Info est une application indépendante. Elle n'est pas éditée par l'État, Bison Futé ni un concessionnaire autoroutier, et ne représente aucun organisme public.
+
 En route et besoin de carburant, d'un café, de toilettes ou d'une aire pour faire une pause ? Autoroutes Info montre ce qui vous attend sur chaque autoroute française – sortie par sortie, classé par point kilométrique, dans votre sens de circulation.
 
 Choisissez une autoroute et votre sens, et vous obtenez :
@@ -34,7 +36,10 @@ PENSÉE POUR LES CONDUCTEURS
 • aucun compte, aucune inscription ; votre position reste sur le téléphone
 • achat unique pour supprimer la publicité
 
-SOURCES DES DONNÉES
-Données autoroutières © contributeurs OpenStreetMap (ODbL). Points kilométriques officiels : Wikipédia. Trafic : Bison Futé (Licence Ouverte). Prix des carburants : moyenne nationale hebdomadaire (fuel-prices.eu, Bulletin pétrolier de l'UE), pas le prix d'une station précise.
+SOURCES DES DONNÉES (sources officielles et ouvertes)
+• Infos trafic : Bison Futé, ministère chargé des Transports (Licence Ouverte) – https://www.bison-fute.gouv.fr – flux de données : https://tipi.bison-fute.gouv.fr
+• Prix des carburants : moyenne nationale hebdomadaire, Bulletin pétrolier de l'UE (Commission européenne) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu ; ce n'est pas le prix d'une station précise
+• Données autoroutières : © contributeurs OpenStreetMap (ODbL) – https://www.openstreetmap.org/copyright
+• Points kilométriques : Wikipédia – https://fr.wikipedia.org
 
 Application indépendante, sans lien avec Vinci Autoroutes, APRR, Sanef ni aucun organisme public. Respectez toujours la signalisation et le Code de la route ; n'utilisez pas le téléphone en conduisant.

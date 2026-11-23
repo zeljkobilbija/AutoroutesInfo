@@ -4,7 +4,9 @@ Autoroutes Info: France roads
 KRATAK OPIS (69/80):
 Exits, service areas, fuel and traffic news on every French motorway.
 
-PUN OPIS (2131/4000):
+PUN OPIS (2649/4000):
+⚠️ Unofficial app: Autoroutes Info is an independent app. It is not published by the French government, Bison Futé or any motorway operator, and does not represent any government entity.
+
 On the road in France and need fuel, a coffee, a restroom or a place to rest? Autoroutes Info shows what's ahead on every French autoroute – exit by exit, sorted by kilometre, in your direction of travel.
 
 Pick a motorway and your direction, and you get:
@@ -35,7 +37,10 @@ MADE FOR DRIVERS
 • one-time purchase to remove ads
 • 18 languages
 
-DATA SOURCES
-Motorway data © OpenStreetMap contributors (ODbL). Official kilometres: Wikipedia. Traffic: Bison Futé (Licence Ouverte). Fuel prices: weekly national average (fuel-prices.eu, EU Weekly Oil Bulletin), not the price at a specific station.
+DATA SOURCES (official and open sources)
+• Traffic news: Bison Futé, French Ministry of Transport (Licence Ouverte) – https://www.bison-fute.gouv.fr – data feed: https://tipi.bison-fute.gouv.fr
+• Fuel prices: weekly national average, EU Weekly Oil Bulletin (European Commission) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu; not the price of a specific station
+• Motorway data: © OpenStreetMap contributors (ODbL) – https://www.openstreetmap.org/copyright
+• Official kilometre points: Wikipedia – https://en.wikipedia.org
 
 Independent app, not affiliated with Vinci Autoroutes, APRR, Sanef or any government agency. Always follow road signs and traffic rules; do not use your phone while driving.
