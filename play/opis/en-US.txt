@@ -38,7 +38,7 @@ MADE FOR DRIVERS
 • 18 languages
 
 DATA SOURCES (official and open sources)
-• Traffic news: Bison Futé, French Ministry of Transport (Licence Ouverte) – https://www.bison-fute.gouv.fr – data feed: https://tipi.bison-fute.gouv.fr
+• Traffic news: Bison Futé, French Ministry of Transport (Licence Ouverte) – https://www.bison-fute.gouv.fr – open data: https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede
 • Fuel prices: weekly national average, EU Weekly Oil Bulletin (European Commission) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu; not the price of a specific station
 • Motorway data: © OpenStreetMap contributors (ODbL) – https://www.openstreetmap.org/copyright
 • Official kilometre points: Wikipedia – https://en.wikipedia.org

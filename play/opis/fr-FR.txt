@@ -37,7 +37,7 @@ PENSÉE POUR LES CONDUCTEURS
 • achat unique pour supprimer la publicité
 
 SOURCES DES DONNÉES (sources officielles et ouvertes)
-• Infos trafic : Bison Futé, ministère chargé des Transports (Licence Ouverte) – https://www.bison-fute.gouv.fr – flux de données : https://tipi.bison-fute.gouv.fr
+• Infos trafic : Bison Futé, ministère chargé des Transports (Licence Ouverte) – https://www.bison-fute.gouv.fr – données ouvertes : https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede
 • Prix des carburants : moyenne nationale hebdomadaire, Bulletin pétrolier de l'UE (Commission européenne) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu ; ce n'est pas le prix d'une station précise
 • Données autoroutières : © contributeurs OpenStreetMap (ODbL) – https://www.openstreetmap.org/copyright
 • Points kilométriques : Wikipédia – https://fr.wikipedia.org
