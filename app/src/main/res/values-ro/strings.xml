@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Notificările sunt dezactivate. Activați-le pentru a vedea știrile din trafic.</string>
     <string name="stanje_dozvola">Notificările sunt dezactivate pentru această aplicație.</string>
     <string name="stanje_dozvola_poruka">Pentru a primi știri despre accidente, cozi și închideri, permiteți notificările pentru această aplicație în setările telefonului. Atingeți Setări și activați notificările.</string>
-    <string name="stanje_izvor">Date de trafic: Bison Futé (statul francez, Licence Ouverte) – doar rețeaua de stat; autostrăzile cu taxă (Vinci, APRR, Sanef…) nu sunt încă incluse. Atingeți un mesaj pentru textul complet (în franceză).</string>
+    <string name="stanje_izvor">Date de trafic: Bison Futé (statul francez, DGITM) – toate autostrăzile, inclusiv cele cu taxă (Vinci, APRR, Sanef…). Avertizările de siguranță rutieră apar primele. Fiecare mesaj indică sursa („Information fournie par …”) și ora ultimei actualizări. Atingeți un mesaj pentru textul complet (în franceză).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Din %s</string>
     <string name="stanje_na_mapi">Arată pe hartă</string>

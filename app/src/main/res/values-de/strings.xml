@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Benachrichtigungen sind aus. Schalten Sie sie ein, um Verkehrsmeldungen zu sehen.</string>
     <string name="stanje_dozvola">Benachrichtigungen sind für diese App ausgeschaltet.</string>
     <string name="stanje_dozvola_poruka">Um Meldungen über Unfälle, Staus und Sperrungen zu erhalten, erlauben Sie Benachrichtigungen für diese App in den Telefoneinstellungen. Tippen Sie auf Einstellungen und schalten Sie sie ein.</string>
-    <string name="stanje_izvor">Verkehrsdaten: Bison Futé (französischer Staat, Licence Ouverte) – nur staatliches Netz; Mautautobahnen (Vinci, APRR, Sanef…) sind noch nicht enthalten. Meldung antippen für den vollständigen Text (französisch).</string>
+    <string name="stanje_izvor">Verkehrsdaten: Bison Futé (französischer Staat, DGITM) – alle Autobahnen, auch Mautautobahnen (Vinci, APRR, Sanef…). Sicherheitswarnungen stehen oben. Jede Meldung nennt ihre Quelle („Information fournie par …“) und die Zeit der letzten Aktualisierung. Meldung antippen für den vollständigen Text (französisch).</string>
     <string name="stanje_kasnjenje">+%d Min.</string>
     <string name="stanje_od">Seit %s</string>
     <string name="stanje_na_mapi">Auf Karte zeigen</string>

@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Az értesítések ki vannak kapcsolva. Kapcsolja be őket a forgalmi hírekhez.</string>
     <string name="stanje_dozvola">Az értesítések ki vannak kapcsolva ennél az alkalmazásnál.</string>
     <string name="stanje_dozvola_poruka">Ha híreket szeretne kapni balesetekről, torlódásokról és lezárásokról, engedélyezze az alkalmazás értesítéseit a telefon beállításaiban. Koppintson a Beállítások gombra, és kapcsolja be őket.</string>
-    <string name="stanje_izvor">Forgalmi adatok: Bison Futé (francia állam, Licence Ouverte) – csak az állami hálózat; a fizetős autópályák (Vinci, APRR, Sanef…) még nincsenek benne. Koppintson egy hírre a teljes szövegért (franciául).</string>
+    <string name="stanje_izvor">Forgalmi adatok: Bison Futé (francia állam, DGITM) – minden autópálya, a fizetősek is (Vinci, APRR, Sanef…). A közlekedésbiztonsági figyelmeztetések elöl állnak. Minden hír megnevezi a forrását („Information fournie par …”) és az utolsó frissítés idejét. Koppintson egy hírre a teljes szövegért (franciául).</string>
     <string name="stanje_kasnjenje">+%d perc</string>
     <string name="stanje_od">%s óta</string>
     <string name="stanje_na_mapi">Megjelenítés térképen</string>

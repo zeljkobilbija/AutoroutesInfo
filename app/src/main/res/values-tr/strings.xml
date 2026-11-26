@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Bildirimler kapalı. Trafik haberlerini görmek için açın.</string>
     <string name="stanje_dozvola">Bu uygulama için bildirimler kapalı.</string>
     <string name="stanje_dozvola_poruka">Kaza, kuyruk ve kapanma haberlerini almak için telefon ayarlarından bu uygulamanın bildirimlerine izin verin. Ayarlar\'a dokunun ve bildirimleri açın.</string>
-    <string name="stanje_izvor">Trafik verileri: Bison Futé (Fransız devleti, Licence Ouverte) – yalnızca devlet ağı; ücretli otoyollar (Vinci, APRR, Sanef…) henüz dahil değil. Tam metin için bir habere dokunun (Fransızca).</string>
+    <string name="stanje_izvor">Trafik verileri: Bison Futé (Fransız devleti, DGITM) – ücretli olanlar dahil tüm otoyollar (Vinci, APRR, Sanef…). Yol güvenliği uyarıları önce gösterilir. Her haber kaynağını («Information fournie par …») ve son güncelleme saatini belirtir. Tam metin için bir habere dokunun (Fransızca).</string>
     <string name="stanje_kasnjenje">+%d dk</string>
     <string name="stanje_od">%s itibarıyla</string>
     <string name="stanje_na_mapi">Haritada göster</string>

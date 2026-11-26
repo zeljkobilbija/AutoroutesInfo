@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Obavijesti su isključene. Uključite ih da biste vidjeli vijesti o prometu.</string>
     <string name="stanje_dozvola">Obavijesti su isključene za ovu aplikaciju.</string>
     <string name="stanje_dozvola_poruka">Da biste primali vijesti o nesrećama, kolonama i zatvaranjima, dopustite obavijesti za ovu aplikaciju u postavkama telefona. Dodirnite Postavke i uključite obavijesti.</string>
-    <string name="stanje_izvor">Podaci o prometu: Bison Futé (francuska država, Licence Ouverte) – samo državna mreža; autoceste s naplatom (Vinci, APRR, Sanef…) još nisu uključene. Dodirnite vijest za cijeli tekst (na francuskom).</string>
+    <string name="stanje_izvor">Podaci o prometu: Bison Futé (francuska država, DGITM) – sve autoceste, i one s naplatom (Vinci, APRR, Sanef…). Upozorenja o sigurnosti prikazuju se prva. Svaka vijest navodi izvor („Information fournie par …“) i vrijeme zadnjeg ažuriranja. Dodirnite vijest za cijeli tekst (na francuskom).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Od %s</string>
     <string name="stanje_na_mapi">Prikaži na karti</string>

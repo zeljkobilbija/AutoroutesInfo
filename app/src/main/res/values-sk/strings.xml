@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Oznámenia sú vypnuté. Zapnite ich a uvidíte dopravné správy.</string>
     <string name="stanje_dozvola">Upozornenia sú pre túto aplikáciu vypnuté.</string>
     <string name="stanje_dozvola_poruka">Ak chcete dostávať správy o nehodách, kolónach a uzávierkach, povoľte oznámenia pre túto aplikáciu v nastaveniach telefónu. Ťuknite na Nastavenia a oznámenia zapnite.</string>
-    <string name="stanje_izvor">Dopravné údaje: Bison Futé (francúzsky štát, Licence Ouverte) – iba štátna sieť; spoplatnené diaľnice (Vinci, APRR, Sanef…) zatiaľ nie sú zahrnuté. Ťuknutím na správu zobrazíte celý text (vo francúzštine).</string>
+    <string name="stanje_izvor">Dopravné údaje: Bison Futé (francúzsky štát, DGITM) – všetky diaľnice vrátane spoplatnených (Vinci, APRR, Sanef…). Výstrahy týkajúce sa bezpečnosti sú zobrazené ako prvé. Pri každej správe je uvedený zdroj („Information fournie par …“) a čas poslednej aktualizácie. Ťuknutím na správu zobrazíte celý text (vo francúzštine).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Od %s</string>
     <string name="stanje_na_mapi">Zobraziť na mape</string>

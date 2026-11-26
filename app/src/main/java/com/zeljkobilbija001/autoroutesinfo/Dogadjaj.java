@@ -11,7 +11,9 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Jedna saobraćajna situacija iz Bison Futé (DATEX II, državna mreža bez naplate; Licence Ouverte 2.0).
+ * Jedna saobraćajna situacija iz Bison Futé (DATEX II; tokovi „Action C“ – bezbednost i „Action B“ – sav
+ * saobraćaj, i autoputevi sa naplatom; licence de réutilisation DGITM). Licenca traži uz svaku poruku
+ * „Information fournie par …“ + ime proizvođača i vreme poslednjeg ažuriranja, bez menjanja sadržaja.
  * Situacija ima jedan ili više zapisa (Accident, AbnormalTraffic, radovi, zatvaranja…), početnu i krajnju
  * tačku sa koordinatama (od → do = smer vožnje) i opis na francuskom ("De Lyon vers Marseille").
  */
@@ -30,10 +32,11 @@ public final class Dogadjaj {
     public final long pocetak;     // ms, 0 = nepoznato
     public final double lat, lon;  // početak (od); NaN ako nema koordinata
     public final double lat2, lon2; // kraj (do, određuje smer); NaN ako je tačka
+    public final boolean bezbednost; // „Action C“ (bezbednost na putu): u listi uvek prva
     private final boolean bezObavestenja;
 
     private Dogadjaj(String id, int vrsta, String deonica, String smer, String opis, long pocetak,
-                     double lat, double lon, double lat2, double lon2, boolean bezObavestenja) {
+                     double lat, double lon, double lat2, double lon2, boolean bezObavestenja, boolean bezbednost) {
         this.id = id;
         this.vrsta = vrsta;
         this.deonica = deonica;
@@ -46,6 +49,7 @@ public final class Dogadjaj {
         this.lat2 = lat2;
         this.lon2 = lon2;
         this.bezObavestenja = bezObavestenja;
+        this.bezbednost = bezbednost;
     }
 
     /** Da li zbog ove poruke vredi poslati obaveštenje (udes, kolona, zatvoren put, opasnost). */
@@ -73,6 +77,11 @@ public final class Dogadjaj {
     private static final Pattern MESTO_C = Pattern.compile(
             "<ns2:alertCMethod4(Primary|Secondary)PointLocation>[\\s\\S]*?<ns2:alertCLocationName>[\\s\\S]*?<ns2:value[^>]*>([^<]*)</ns2:value>");
     private static final Pattern VERS = Pattern.compile("^De (.+?) vers (.+)$");
+    private static final Pattern PROIZVODJAC = Pattern.compile(
+            "<ns2:sourceName>[\\s\\S]*?<ns2:value[^>]*>([^<]*)</ns2:value>");
+    private static final Pattern ORGANIZACIJA = Pattern.compile("<ns2:sourceIdentification>([^<]+)<");
+    private static final Pattern AZURIRANO = Pattern.compile("<ns2:situationVersionTime>([^<]+)<");
+    private static final Pattern ZAVRSEN = Pattern.compile("<ns2:end>true</ns2:end>");
 
     /** Oznake puteva iz situacije: "A7", "N20". */
     static Set<String> putevi(String sit) {
@@ -83,8 +92,13 @@ public final class Dogadjaj {
     }
 
     /** null ako situacija nije aktuelna (planirani radovi u budućnosti, istekla) ili nije stvarna. */
-    static Dogadjaj izDatex(String id, String sit, long sad) {
+    static Dogadjaj izDatex(String id, String sit, long sad, boolean bezbednost) {
         if (sit.contains("<ns2:informationStatus>") && !sit.contains("<ns2:informationStatus>real")) return null;
+        // završena situacija (svi zapisi sa <end>true</end>) ostaje u snimku još neko vreme
+        int zapisa = 0, zavrsenih = 0;
+        for (Matcher x = ZAPIS.matcher(sit); x.find(); ) zapisa++;
+        for (Matcher x = ZAVRSEN.matcher(sit); x.find(); ) zavrsenih++;
+        if (zapisa > 0 && zavrsenih >= zapisa) return null;
         long pocetak = 0, kraj = 0;
         Matcher mp = POCETAK.matcher(sit);
         while (mp.find()) {
@@ -123,6 +137,17 @@ public final class Dogadjaj {
         }
         StringBuilder opis = new StringBuilder(String.join(" · ", naziviZapisa));
         for (String k : komentari) opis.append(opis.length() > 0 ? ". " : "").append(k);
+        // licenca: „Information fournie par …“ + proizvođač + vreme poslednjeg ažuriranja
+        Matcher mi = PROIZVODJAC.matcher(sit);
+        // proizvođač: "Société concessionnaire d'autoroute/ASF" → "ASF", "…/DIR Nord" → "DIR Nord"; inače sourceName
+        Matcher mo2 = ORGANIZACIJA.matcher(sit);
+        String proizvodjac = mo2.find() ? xml(mo2.group(1)).replaceFirst("^.*/", "").trim() : "";
+        if (proizvodjac.isEmpty() && mi.find()) proizvodjac = xml(mi.group(1)).trim();
+        Matcher ma = AZURIRANO.matcher(sit);
+        long azurirano = ma.find() ? vreme(ma.group(1)) : 0;
+        opis.append("\nInformation fournie par ").append(proizvodjac.isEmpty() ? "Bison Futé" : proizvodjac);
+        if (azurirano > 0) opis.append(" · mise à jour ")
+                .append(new SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.FRANCE).format(new Date(azurirano)));
 
         // deonica: mesta po tabeli lokacija (sekundarno = početak, primarno = kraj)
         String prim = "", sek = "";
@@ -148,7 +173,7 @@ public final class Dogadjaj {
                 lon = broj(mt.group(2));
             }
         }
-        return new Dogadjaj(id, vrsta, deonica, smer, opis.toString(), pocetak, lat, lon, lat2, lon2, samoKvar);
+        return new Dogadjaj(id, vrsta, deonica, smer, opis.toString(), pocetak, lat, lon, lat2, lon2, samoKvar, bezbednost);
     }
 
     /**
@@ -191,7 +216,7 @@ public final class Dogadjaj {
         if (plus == minus) return this;
         double[] t = naKm(p, naj.deonica, naj.km + (plus ? 5 : -5));
         if (t == null) return this;
-        return new Dogadjaj(id, vrsta, deonica, smer, opis, pocetak, lat, lon, t[0], t[1], bezObavestenja);
+        return new Dogadjaj(id, vrsta, deonica, smer, opis, pocetak, lat, lon, t[0], t[1], bezObavestenja, bezbednost);
     }
 
     /** Tačka na autoputu na datom km (linearno između susednih mesta sa koordinatama). */

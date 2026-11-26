@@ -100,7 +100,7 @@
     <string name="stanje_iskljuceno">Notifications are off. Turn them on to see traffic news.</string>
     <string name="stanje_dozvola">Notifications are turned off for this app.</string>
     <string name="stanje_dozvola_poruka">To receive news about accidents, queues and closures, allow notifications for this app in your phone settings. Tap Settings and turn notifications on.</string>
-    <string name="stanje_izvor">Traffic data: Bison Futé (French State, Licence Ouverte) – state-run roads only; toll motorways (Vinci, APRR, Sanef…) are not included yet. Tap a report for the full text (in French).</string>
+    <string name="stanje_izvor">Traffic data: Bison Futé (French State, DGITM) – all motorways, including toll motorways (Vinci, APRR, Sanef…). Road-safety alerts are shown first. Each report names its source (“Information fournie par …”) and the time of the last update. Tap a report for the full text (in French).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Since %s</string>
     <string name="stanje_na_mapi">Show on map</string>

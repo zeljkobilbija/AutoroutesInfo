@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Las notificaciones están desactivadas. Actívalas para ver las noticias de tráfico.</string>
     <string name="stanje_dozvola">Las notificaciones están desactivadas para esta app.</string>
     <string name="stanje_dozvola_poruka">Para recibir noticias sobre accidentes, retenciones y cierres, permite las notificaciones de esta aplicación en los ajustes del teléfono. Toca Ajustes y actívalas.</string>
-    <string name="stanje_izvor">Datos de tráfico: Bison Futé (Estado francés, Licence Ouverte) – solo red estatal; las autopistas de peaje (Vinci, APRR, Sanef…) aún no están incluidas. Toque un aviso para ver el texto completo (en francés).</string>
+    <string name="stanje_izvor">Datos de tráfico: Bison Futé (Estado francés, DGITM) – todas las autopistas, también las de peaje (Vinci, APRR, Sanef…). Los avisos de seguridad vial aparecen primero. Cada aviso indica su fuente («Information fournie par …») y la hora de la última actualización. Toque un aviso para ver el texto completo (en francés).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Desde %s</string>
     <string name="stanje_na_mapi">Ver en el mapa</string>

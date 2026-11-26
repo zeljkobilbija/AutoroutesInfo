@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Les notifications sont désactivées. Activez-les pour voir les infos trafic.</string>
     <string name="stanje_dozvola">Les notifications sont désactivées pour cette application.</string>
     <string name="stanje_dozvola_poruka">Pour recevoir les infos sur les accidents, bouchons et fermetures, autorisez les notifications de cette appli dans les réglages du téléphone. Touchez Réglages et activez-les.</string>
-    <string name="stanje_izvor">Infos trafic : Bison Futé (État, Licence Ouverte) – réseau non concédé uniquement ; les autoroutes à péage (Vinci, APRR, Sanef…) ne sont pas encore incluses. Touchez un message pour le texte complet.</string>
+    <string name="stanje_izvor">Infos trafic : Bison Futé (État, DGITM) – toutes les autoroutes, y compris les autoroutes à péage (Vinci, APRR, Sanef…). Les informations liées à la sécurité routière sont affichées en premier. Chaque message indique « Information fournie par … » et l’heure de la dernière mise à jour. Touchez un message pour le texte complet.</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Depuis %s</string>
     <string name="stanje_na_mapi">Voir sur la carte</string>

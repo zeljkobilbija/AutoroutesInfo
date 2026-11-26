@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">As notificações estão desativadas. Ative-as para ver as notícias de trânsito.</string>
     <string name="stanje_dozvola">As notificações estão desativadas para este app.</string>
     <string name="stanje_dozvola_poruka">Para receber notícias sobre acidentes, filas e interdições, permita as notificações desta app nas definições do telemóvel. Toque em Definições e ative-as.</string>
-    <string name="stanje_izvor">Dados de trânsito: Bison Futé (Estado francês, Licence Ouverte) – apenas rede estatal; as autoestradas com portagem (Vinci, APRR, Sanef…) ainda não estão incluídas. Toque numa notícia para ver o texto completo (em francês).</string>
+    <string name="stanje_izvor">Dados de trânsito: Bison Futé (Estado francês, DGITM) – todas as autoestradas, também com portagem (Vinci, APRR, Sanef…). Os avisos de segurança rodoviária aparecem primeiro. Cada notícia indica a fonte («Information fournie par …») e a hora da última atualização. Toque numa notícia para ver o texto completo (em francês).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Desde %s</string>
     <string name="stanje_na_mapi">Ver no mapa</string>

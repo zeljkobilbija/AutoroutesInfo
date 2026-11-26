@@ -99,7 +99,7 @@
     <string name="stanje_iskljuceno">Powiadomienia są wyłączone. Włącz je, aby zobaczyć informacje drogowe.</string>
     <string name="stanje_dozvola">Powiadomienia są wyłączone dla tej aplikacji.</string>
     <string name="stanje_dozvola_poruka">Aby otrzymywać informacje o wypadkach, korkach i zamknięciach, zezwól na powiadomienia tej aplikacji w ustawieniach telefonu. Dotknij Ustawienia i włącz powiadomienia.</string>
-    <string name="stanje_izvor">Dane o ruchu: Bison Futé (państwo francuskie, Licence Ouverte) – tylko sieć państwowa; płatne autostrady (Vinci, APRR, Sanef…) nie są jeszcze uwzględnione. Dotknij komunikatu, aby zobaczyć pełny tekst (po francusku).</string>
+    <string name="stanje_izvor">Dane o ruchu: Bison Futé (państwo francuskie, DGITM) – wszystkie autostrady, także płatne (Vinci, APRR, Sanef…). Ostrzeżenia dotyczące bezpieczeństwa są wyświetlane jako pierwsze. Każdy komunikat podaje źródło („Information fournie par …”) i czas ostatniej aktualizacji. Dotknij komunikatu, aby zobaczyć pełny tekst (po francusku).</string>
     <string name="stanje_kasnjenje">+%d min</string>
     <string name="stanje_od">Od %s</string>
     <string name="stanje_na_mapi">Pokaż na mapie</string>
