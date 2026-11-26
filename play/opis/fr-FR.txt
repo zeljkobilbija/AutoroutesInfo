@@ -21,7 +21,7 @@ MODE CONDUITE
 Lancez le Mode conduite : l'application reconnaît l'autoroute sur laquelle vous roulez, le point kilométrique (comme sur les bornes) et votre sens, et affiche les prochaines sorties, aires et stations devant vous. Quand vous changez d'autoroute, la liste suit. Arrêt d'un simple toucher ou en fermant l'application.
 
 INFOS TRAFIC
-Accidents, bouchons, fermetures et chantiers de Bison Futé sur le réseau de l'État, avec le sens de circulation. Avec les notifications activées, vous êtes prévenu pour l'autoroute choisie ou celle où vous roulez. Les autoroutes à péage (Vinci, APRR, Sanef…) ne sont pas encore incluses.
+Accidents, bouchons, fermetures et chantiers de Bison Futé sur toutes les autoroutes françaises, y compris les autoroutes à péage (Vinci, APRR, Sanef…), avec le sens de circulation. Les informations liées à la sécurité routière sont affichées en premier. Avec les notifications activées, vous êtes prévenu pour l'autoroute choisie ou celle où vous roulez.
 
 COUVERTURE
 50 autoroutes, de l'A1 Paris–Lille et l'A6 Paris–Lyon à l'A7 Autoroute du Soleil, l'A10, l'A9 La Languedocienne et l'A8 La Provençale.
@@ -37,7 +37,7 @@ PENSÉE POUR LES CONDUCTEURS
 • achat unique pour supprimer la publicité
 
 SOURCES DES DONNÉES (sources officielles et ouvertes)
-• Infos trafic : Bison Futé, ministère chargé des Transports (Licence Ouverte) – https://www.bison-fute.gouv.fr – données ouvertes : https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede
+• Infos trafic : Bison Futé, ministère chargé des Transports (DGITM), selon les licences de réutilisation des données « Action B » et « Action C » – https://www.bison-fute.gouv.fr
 • Prix des carburants : moyenne nationale hebdomadaire, Bulletin pétrolier de l'UE (Commission européenne) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu ; ce n'est pas le prix d'une station précise
 • Données autoroutières : © contributeurs OpenStreetMap (ODbL) – https://www.openstreetmap.org/copyright
 • Points kilométriques : Wikipédia – https://fr.wikipedia.org

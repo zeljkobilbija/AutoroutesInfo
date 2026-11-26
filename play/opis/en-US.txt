@@ -21,7 +21,7 @@ DRIVING MODE
 Start Driving mode and the app finds the motorway you are on, the kilometre (as on the roadside markers) and your direction, and shows the next exits, service areas and fuel stations ahead. When you change motorway, the list follows you. Stop it with one tap or by closing the app.
 
 TRAFFIC NEWS
-Accidents, queues, closures and roadworks from Bison Futé on the state-run network, with direction. With notifications on, you get alerts for the motorway you selected or the one you are driving on. Toll motorways (Vinci, APRR, Sanef…) are not included yet.
+Accidents, queues, closures and roadworks from Bison Futé on all French motorways, including toll motorways (Vinci, APRR, Sanef…), with direction. Road-safety alerts are shown first. With notifications on, you get alerts for the motorway you selected or the one you are driving on.
 
 COVERAGE
 50 motorways, from the A1 Paris–Lille and A6 Paris–Lyon to the A7 Autoroute du Soleil, the A10, the A9 and the A8 to the Riviera.
@@ -38,7 +38,7 @@ MADE FOR DRIVERS
 • 18 languages
 
 DATA SOURCES (official and open sources)
-• Traffic news: Bison Futé, French Ministry of Transport (Licence Ouverte) – https://www.bison-fute.gouv.fr – open data: https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede
+• Traffic news: Bison Futé, French Ministry of Transport (DGITM), under the data reuse licences for “Action B” and “Action C” events – https://www.bison-fute.gouv.fr
 • Fuel prices: weekly national average, EU Weekly Oil Bulletin (European Commission) – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en – via https://www.fuel-prices.eu; not the price of a specific station
 • Motorway data: © OpenStreetMap contributors (ODbL) – https://www.openstreetmap.org/copyright
 • Official kilometre points: Wikipedia – https://en.wikipedia.org
